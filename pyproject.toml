@@ -1,0 +1,17 @@
+[project]
+name = "barcode-generator"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "leanne"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "python-barcode (>=0.16.1,<0.17.0)",
+    "pillow (>=12.2.0,<13.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
